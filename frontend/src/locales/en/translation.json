@@ -1,0 +1,48 @@
+{
+  "appName": "TeleSeva",
+  "tagline": "Healthcare that reaches every village",
+  "nav": {
+    "dashboard": "Dashboard",
+    "symptomChecker": "Symptom Checker",
+    "appointments": "Appointments",
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Log Out"
+  },
+  "login": {
+    "title": "Welcome back",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Log In",
+    "googleButton": "Continue with Google",
+    "noAccount": "Don't have an account?"
+  },
+  "signup": {
+    "title": "Create your account",
+    "name": "Full name",
+    "submit": "Sign Up",
+    "haveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}",
+    "upcomingAppointments": "Upcoming Appointments",
+    "checkSymptoms": "Check Your Symptoms",
+    "bookConsultation": "Book a Consultation"
+  },
+  "symptomChecker": {
+    "title": "AI Symptom Checker",
+    "description": "Describe your symptoms and get a preliminary assessment. This does not replace professional medical advice.",
+    "addSymptom": "Add symptom",
+    "analyze": "Analyze Symptoms",
+    "riskLevel": "Risk Level",
+    "possibleConditions": "Possible Conditions",
+    "recommendation": "Recommendation"
+  },
+  "videoCall": {
+    "title": "Video Consultation",
+    "joinCall": "Join Call",
+    "endCall": "End Call",
+    "mute": "Mute",
+    "unmute": "Unmute"
+  }
+}

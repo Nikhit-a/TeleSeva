@@ -1,0 +1,48 @@
+{
+  "appName": "टेलीसेवा",
+  "tagline": "हर गांव तक पहुंचने वाली स्वास्थ्य सेवा",
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "symptomChecker": "लक्षण जांचें",
+    "appointments": "अपॉइंटमेंट",
+    "login": "लॉग इन करें",
+    "signup": "साइन अप करें",
+    "logout": "लॉग आउट"
+  },
+  "login": {
+    "title": "वापसी पर स्वागत है",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "submit": "लॉग इन करें",
+    "googleButton": "Google से जारी रखें",
+    "noAccount": "खाता नहीं है?"
+  },
+  "signup": {
+    "title": "अपना खाता बनाएं",
+    "name": "पूरा नाम",
+    "submit": "साइन अप करें",
+    "haveAccount": "पहले से खाता है?"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है, {{name}}",
+    "upcomingAppointments": "आगामी अपॉइंटमेंट",
+    "checkSymptoms": "अपने लक्षण जांचें",
+    "bookConsultation": "परामर्श बुक करें"
+  },
+  "symptomChecker": {
+    "title": "एआई लक्षण जांचकर्ता",
+    "description": "अपने लक्षणों का वर्णन करें और प्रारंभिक आकलन प्राप्त करें। यह पेशेवर चिकित्सा सलाह का विकल्प नहीं है।",
+    "addSymptom": "लक्षण जोड़ें",
+    "analyze": "लक्षणों का विश्लेषण करें",
+    "riskLevel": "जोखिम स्तर",
+    "possibleConditions": "संभावित स्थितियां",
+    "recommendation": "सिफारिश"
+  },
+  "videoCall": {
+    "title": "वीडियो परामर्श",
+    "joinCall": "कॉल में शामिल हों",
+    "endCall": "कॉल समाप्त करें",
+    "mute": "म्यूट करें",
+    "unmute": "अनम्यूट करें"
+  }
+}
