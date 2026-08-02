@@ -2,7 +2,7 @@
 
 A full-stack telemedicine platform enabling remote doctor consultations for rural communities. Patients can check their symptoms with an AI-assisted triage tool, book video consultations with doctors, and chat/video call in real time — all in their preferred language.
 
-**Stack:** React.js · Node.js · Express.js · MongoDB · Python (Flask) · WebRTC · Firebase Authentication · Socket.io
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Python (Flask) · WebRTC · Firebase Authentication · Socket.io
 
 ## Features
 
