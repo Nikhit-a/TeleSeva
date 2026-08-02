@@ -72,6 +72,4 @@ replace the `predict_with_rules()` call in the `/analyze` route with a
 `tf.keras.models.load_model()`-based inference function — the API contract
 stays identical, so nothing else in the stack needs to change.
 
-## License
 
-MIT — free to use for learning or as a portfolio project.
