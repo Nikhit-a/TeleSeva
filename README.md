@@ -4,6 +4,8 @@ A full-stack telemedicine platform enabling remote doctor consultations for rura
 
 **Tech Stack:** React.js · Node.js · Express.js · MongoDB · Python (Flask) · WebRTC · Firebase Authentication · Socket.io
 
+- **TeleSeva** - built this for Smart India Hackathon 2025 (Problem Statement - 18)
+
 ## Features
 
 - 🔐 **Firebase Authentication** — secure email/password and Google sign-in
